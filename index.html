@@ -3,396 +3,110 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Mageta Software Inc. — Digital Products & Creative Technology</title>
-    <meta name="description" content="Mageta Software Inc. delivers software, web experiences, brand design, and dependable IT support for ambitious teams.">
-    <meta name="google-site-verification" content="L8-V16ZWjFBvVZFWt5DJJDEX_yqvw6G18zSpwEfJtVE" />
+    <meta name="description" content="Mageta Software Inc. builds custom web applications, digital platforms, brand systems, and IT solutions for growing businesses and ambitious teams.">
+    <title>Mageta Software Inc. — Digital products for growing businesses</title>
     <link rel="icon" type="image/png" href="assets/images/Logo%20mageta.png">
-    <link rel="shortcut icon" href="assets/images/Logo%20mageta.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="has-splash">
-
-<div class="logo-splash" id="logo-splash" role="status" aria-label="Loading Mageta Software">
-    <div class="splash-mark">
-        <span class="splash-line"></span>
-        <img src="assets/images/Logo mageta.png" alt="Mageta Software Inc. logo">
-        <span class="splash-line"></span>
-    </div>
-    <p class="splash-name">Mageta Software Inc.</p>
-    <p class="splash-status">Building what moves business forward <span>///</span></p>
-</div>
-
-<!-- NAVIGATION -->
+<body>
 <header class="navbar">
     <div class="nav-container">
-        <div class="logo" onclick="window.location.href='index.html'">Mageta<span>Software.inc</span></div>
-        <nav id="navMenu">
-            <a href="index.html" class="nav-link">HOME</a>
-            <a href="about.html" class="nav-link">ABOUT</a>
+        <a class="logo" href="index.html" aria-label="Mageta Software Inc. home">Mageta<span>Software Inc.</span></a>
+        <nav id="navMenu" aria-label="Main navigation">
             <a href="#services" class="nav-link">SERVICES</a>
-            <a href="#projects" class="nav-link">PROJECTS</a>
-            <a href="#contact" class="nav-link">CONTACT</a>
+            <a href="#projects" class="nav-link">WORK</a>
+            <a href="#approach" class="nav-link">APPROACH</a>
         </nav>
-        <button id="theme-toggle" class="theme-toggle-button" aria-label="Toggle Light/Dark Theme" aria-pressed="false">🌗</button>
+        <a class="nav-cta" href="#contact">LET'S TALK <span aria-hidden="true">↗</span></a>
+        <button id="theme-toggle" class="theme-toggle-button" type="button" aria-label="Toggle light and dark theme" aria-pressed="false">LIGHT</button>
         <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="navMenu" aria-expanded="false">☰</button>
     </div>
 </header>
 
-<!-- HERO SECTION -->
-<section class="hero">
-    <div class="hero-container">
-        <div class="hero-text">
-            <p class="welcome-text">Welcome to :</p>
-            <h1 class="brand">Mageta-<br>Software.inc</h1>
-            <p class="tagline">"Engineering Excellence for Every Industry."</p>
-            <a href="#contact" class="btn-primary">Get Started</a>
-        </div>
-        <div class="hero-image">
-            <img src="assets/images/Logo mageta.png" alt="Mageta Logo" />
-        </div>
-    </div>
-</section>
-
-<!-- SELECTED WORK -->
-<section id="projects" class="projects-section">
-    <div class="section-kicker"><span>01</span> Selected work</div>
-    <div class="projects-heading">
-        <h2>Built for the<br><em>next move.</em></h2>
-        <p>Digital systems, identities, and experiences made to give ambitious teams an unfair advantage.</p>
-    </div>
-    <div class="projects-grid">
-        <a class="project-tile project-tile-wide" href="https://excellence-web-service.vercel.app/" target="_blank" rel="noopener noreferrer">
-            <img src="assets/images/Excellence Web Service.png" alt="Excellence Web Service project">
-            <span class="project-meta"><strong>Excellence Web Service</strong><small>Website portfolio / 2025</small></span>
-        </a>
-        <a class="project-tile" href="https://magetasoftware-in.vercel.app/" target="_blank" rel="noopener noreferrer">
-            <img src="assets/images/Mageta Software.png" alt="Mageta Software project">
-            <span class="project-meta"><strong>Mageta Software</strong><small>Company platform / 2025</small></span>
-        </a>
-        <a class="project-tile" href="https://gabriel-portfolio-mu.vercel.app/" target="_blank" rel="noopener noreferrer">
-            <img src="assets/images/Gabriel Portfolio.png" alt="Gabriel portfolio project">
-            <span class="project-meta"><strong>Gabriel Portfolio</strong><small>Personal identity / 2025</small></span>
-        </a>
-        <a class="project-tile project-tile-wide" href="https://agk-biofuels-web.vercel.app/" target="_blank" rel="noopener noreferrer">
-            <img src="assets/images/AGK Biofuels.png" alt="AGK Biofuels project">
-            <span class="project-meta"><strong>AGK Biofuels</strong><small>Business website / 2025</small></span>
-        </a>
-        <a class="project-tile project-tile-wide" href="https://docket-swart-alpha.vercel.app/" target="_blank" rel="noopener noreferrer">
-            <img src="assets/images/Docket.png" alt="Docket web application project">
-            <span class="project-meta"><strong>Docket</strong><small>Web application / 2026</small></span>
-        </a>
-    </div>
-</section>
-
-<!-- ABOUT / INTRO SECTION -->
-<section class="about-intro">
-    <div class="about-content">
-        <p class="intro-text">MagetaSoftware Inc. is a forward-thinking technology and creative partner based in Norton, Zimbabwe, helping businesses and individuals grow through powerful software, modern web experiences, strong brand identity, and dependable IT support. We build custom websites, web applications, e-commerce platforms, digital branding assets, and tailored technical solutions for clients worldwide.</p>
-        <div class="about-buttons">
-            <a href="#contact" class="btn-secondary">Request Demo</a>
-            <a href="#services" class="btn-outline">View Solutions</a>
-        </div>
-    </div>
-</section>
-
-<section class="mission-vision">
-    <div class="vision-box glass">
-        <h2>Our Vision</h2>
-        <p>To be the leading global catalyst for digital transformation, empowering every business and individual to claim their space and thrive in the modern digital economy.</p>
-    </div>
-    <div class="vision-box glass highlight">
-        <h2>Our Mission</h2>
-        <p>To deliver high-performance software, striking brand design, and reliable IT expertise, making cutting-edge technology accessible, efficient, and profitable for our clients.</p>
-    </div>
-</section>
-
-<section class="values-section">
-    <h2 class="section-title">Core Values</h2>
-    <div class="values-grid">
-        <div class="value-card">
-            <span class="value-icon">🏛️</span>
-            <h4>Heritage & Integrity</h4>
-            <p>Honoring our roots while operating with transparency and dedication in every partnership.</p>
-        </div>
-        <div class="value-card">
-            <span class="value-icon">⚙️</span>
-            <h4>Technical Excellence</h4>
-            <p>Building robust, scalable, and secure solutions that drive productivity.</p>
-        </div>
-        <div class="value-card">
-            <span class="value-icon">🎨</span>
-            <h4>Creative Innovation</h4>
-            <p>Designing distinctive visual identities that help our clients stand out.</p>
-        </div>
-        <div class="value-card">
-            <span class="value-icon">🤝</span>
-            <h4>Customer-Centric Execution</h4>
-            <p>Treating every project with the tailored focus and agility it deserves.</p>
-        </div>
-    </div>
-</section>
-
-<section class="services-section">
-    <h2 class="section-title">Our Service Breakdown</h2>
-    <div class="bento-grid">
-        <div class="bento-card">
-            <h3>Web & Software</h3>
-            <p>Custom websites, e-commerce platforms, web applications, and digital solutions built for growth.</p>
-            <div class="tags">
-                <span>Web Development</span>
-                <span>E-Commerce</span>
+<main>
+    <section class="hero funnel-hero">
+        <div class="hero-container">
+            <div class="hero-text">
+                <p class="welcome-text">DIGITAL PRODUCTS · DESIGN · IT</p>
+                <h1 class="brand">Make your next<br><em>move digital.</em></h1>
+                <p class="funnel-lead">Mageta Software builds custom web applications, digital platforms, brand systems, and IT solutions for growing businesses and ambitious teams—turning complex needs into useful, reliable tools that move work forward.</p>
+                <a href="#contact" class="btn-primary">Start a conversation</a>
+                <p class="hero-note">One focused first conversation. No obligation.</p>
             </div>
+            <div class="hero-image"><img src="assets/images/Logo mageta.png" alt="Mageta Software Inc. emblem"></div>
         </div>
-        <div class="bento-card highlight">
-            <h3>Creative Design</h3>
-            <p>Brand logo design, marketing flyers, social graphics, and digital assets that strengthen your brand.</p>
-            <div class="tags">
-                <span>Branding</span>
-                <span>Graphics</span>
-            </div>
-        </div>
-        <div class="bento-card">
-            <h3>IT Specialist Services</h3>
-            <p>Tech infrastructure guidance, system diagnostics, technical support, and end-to-end consultation.</p>
-            <div class="tags">
-                <span>Support</span>
-                <span>Consulting</span>
-            </div>
-        </div>
-    </div>
-</section>
+        <div class="hero-index"><span>INDEPENDENT DIGITAL PARTNER</span><span>WORKING WORLDWIDE · EST. 2020</span></div>
+    </section>
 
-<section class="values-section">
-    <h2 class="section-title">Who We Serve</h2>
-    <div class="values-grid">
-        <div class="value-card">
-            <span class="value-icon">🏪</span>
-            <h4>Small & Medium Businesses</h4>
-            <p>Looking to establish a professional web presence and streamline their IT needs.</p>
+    <section id="services" class="funnel-section services-funnel">
+        <div class="section-kicker"><span>01</span> What we do</div>
+        <div class="funnel-section-heading">
+            <h2>From first idea<br>to <em>working system.</em></h2>
+            <p>Bring us a challenge, a clear brief, or an early idea. We shape the right combination of technology and design around your goals.</p>
         </div>
-        <div class="value-card">
-            <span class="value-icon">📈</span>
-            <h4>Growing Enterprises</h4>
-            <p>Needing custom web software, brand refreshes, and dedicated IT support.</p>
+        <div class="capability-list">
+            <article class="capability-row"><span class="capability-number">01</span><div><h3>Custom software & web applications</h3><p>Purpose-built portals, workflow tools, e-commerce, and business software designed around how your team works.</p></div><span class="capability-type">BUILD</span></article>
+            <article class="capability-row"><span class="capability-number">02</span><div><h3>Digital platforms & websites</h3><p>Fast, responsive websites and platforms that explain your offer clearly and make it easy for customers to act.</p></div><span class="capability-type">GROW</span></article>
+            <article class="capability-row"><span class="capability-number">03</span><div><h3>Brand & graphic systems</h3><p>Distinctive visual identities and practical design assets that bring consistency to every customer touchpoint.</p></div><span class="capability-type">DEFINE</span></article>
+            <article class="capability-row"><span class="capability-number">04</span><div><h3>IT, hosting & ongoing support</h3><p>Technical guidance, infrastructure setup, troubleshooting, and dependable support as your needs change.</p></div><span class="capability-type">SUPPORT</span></article>
         </div>
-        <div class="value-card">
-            <span class="value-icon">🎤</span>
-            <h4>Entrepreneurs & Creators</h4>
-            <p>Seeking logos, personal branding websites, and digital marketing collateral to launch ideas.</p>
-        </div>
-    </div>
-</section>
+    </section>
 
-<!-- EXPERTISE SECTION -->
-<section id="services" class="expertise">
-    <h2>Our Expertise</h2>
-    <p class="expertise-intro">Mageta Software Inc. provides modern, scalable, and intelligent digital solutions.</p>
-    
-    <!-- Digital architecture -->
-    <div class="expertise-main">
-        <div class="expertise-text">
-            <h3>Digital Solutions</h3>
-            <h4>Software Architecture</h4>
-            <p>Talk to our professional team for guidance on what is best for your organization.</p>
-            <a href="#contact" class="btn-secondary">Consult Now</a>
+    <section id="projects" class="projects-section funnel-section">
+        <div class="section-kicker"><span>02</span> Selected work</div>
+        <div class="projects-heading"><h2>Made to move<br><em>things forward.</em></h2><p>A selection of digital experiences and platforms shaped for real businesses, teams, and creators.</p></div>
+        <div class="projects-grid">
+            <a class="project-tile project-tile-wide" href="https://excellence-web-service.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="View Excellence Web Service website"><img src="assets/images/Excellence Web Service.png" alt="Excellence Web Service website"><span class="project-meta"><strong>Excellence Web Service</strong><small>Service business website · 2025</small><span>Created a clear digital home for a web services brand, presenting its offer and helping prospective clients explore services.</span></span></a>
+            <a class="project-tile" href="https://agk-biofuels-web.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="View AGK Biofuels website"><img src="assets/images/AGK Biofuels.png" alt="AGK Biofuels business website"><span class="project-meta"><strong>AGK Biofuels</strong><small>Business website · 2025</small><span>A focused company website introducing the biofuels business and making its products and direction easier to understand.</span></span></a>
+            <a class="project-tile" href="https://docket-swart-alpha.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="View Docket application"><img src="assets/images/Docket.png" alt="Docket web application"><span class="project-meta"><strong>Docket</strong><small>Web application · 2026</small><span>A browser-based product concept for organizing work and keeping important information accessible in one place.</span></span></a>
+            <a class="project-tile" href="https://gabriel-portfolio-mu.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="View Gabriel portfolio"><img src="assets/images/Gabriel Portfolio.png" alt="Gabriel personal portfolio"><span class="project-meta"><strong>Gabriel Portfolio</strong><small>Personal platform · 2025</small><span>A personal portfolio that brings work, experience, and professional identity together in a polished online presence.</span></span></a>
         </div>
-        <div class="expertise-image">
-            <img src="assets/images/Development.png" alt="Software development solutions" />
-        </div>
-    </div>
+        <p class="proof-note">Project descriptions summarize the delivered scope; outcomes vary by project and are not presented as measured business results.</p>
+    </section>
 
-    <!-- CORE PRODUCTS -->
-    <h3 style="text-align: center; margin-top: 80px; margin-bottom: 40px; font-size: 1.8rem;">Core Products</h3>
-    <div class="products-grid">
-        <div class="product-card">
-            <img src="assets/images/SchoolSystem.png" alt="School management platform" />
-            <h4>School Management</h4>
-            <p>Unified control for timetables, assignments, and digital fee tracking.</p>
+    <section id="approach" class="funnel-section approach-section">
+        <div class="section-kicker"><span>03</span> A clear way to work</div>
+        <div class="funnel-section-heading"><h2>Know what<br>happens <em>next.</em></h2><p>Start with a conversation, agree on the scope, then move through clear milestones with the right people involved.</p></div>
+        <div class="approach-grid">
+            <article><span>01 / DISCOVER</span><h3>Tell us what you need</h3><p>Share the goal, current challenge, desired features, and any timing or budget guidance you already have.</p></article>
+            <article><span>02 / DEFINE</span><h3>Get a practical proposal</h3><p>We clarify the deliverables, schedule, responsibilities, and price before work begins. You can ask questions and adjust the scope.</p></article>
+            <article><span>03 / DELIVER</span><h3>Build in agreed stages</h3><p>Work is planned in milestones with regular reviews. Larger engagements can be split into phases; ongoing support can be scoped as a monthly retainer.</p></article>
         </div>
-        <div class="product-card">
-            <img src="assets/images/Business System.jpg" alt="Business Automation" />
-            <h4>SME Automation</h4>
-            <p>Track inventory and sales effortlessly with an integrated real-time Dashboard.</p>
-        </div>
-        <div class="product-card">
-            <img src="assets/images/SoftwareDevelopment.jpg" alt="Software Development" />
-            <h4>Custom Development</h4>
-            <p>Tailor-made software systems and professional portfolios for your brand.</p>
-        </div>
-    </div>
+        <p class="timeline-note"><strong>Timing & budget:</strong> They depend on scope and availability. We confirm both in writing before commitment; a typical small website may take a few weeks after content and approvals are ready.</p>
+    </section>
 
-    <!-- WORK PROCESS -->
-    <h3 style="text-align: center; margin-top: 80px; margin-bottom: 40px; font-size: 1.8rem;">Proven Work Process</h3>
-    <div class="work-process">
-        <div class="process-step">
-            <div class="step-number">01</div>
-            <div class="step-icon">📞</div>
-            <h4>Consultation</h4>
-            <p>We listen to your specific business needs.</p>
-            <span class="arrow">→</span>
+    <section id="contact" class="funnel-section contact-funnel">
+        <div class="section-kicker"><span>04</span> Your next step</div>
+        <div class="contact-funnel-grid">
+            <div><h2>Tell us what<br>you’re <em>building.</em></h2><p>Send a few details and we’ll reply within two business days to arrange a short discovery call or recommend a next step.</p><a class="contact-email" href="mailto:magetaproductioncompany@gmail.com">magetaproductioncompany@gmail.com ↗</a><p class="contact-location">Remote-first · Zimbabwe · India · South Africa</p></div>
+            <form class="inquiry-form" id="inquiry-form">
+                <label for="inquiry-name">Your name</label><input id="inquiry-name" name="name" autocomplete="name" required>
+                <label for="inquiry-email">Work email</label><input id="inquiry-email" name="email" type="email" autocomplete="email" required>
+                <label for="inquiry-service">What can we help with?</label><select id="inquiry-service" name="service" required><option value="" disabled selected>Select a service</option><option>Custom software or web application</option><option>Website or digital platform</option><option>Brand or graphic design</option><option>IT, hosting, or ongoing support</option><option>Not sure yet</option></select>
+                <label for="inquiry-details">A little about the project</label><textarea id="inquiry-details" name="details" rows="4" placeholder="Goals, timing, or anything else we should know"></textarea>
+                <button class="btn-primary form-submit" type="submit">Prepare my inquiry</button>
+                <p class="form-note">Your email app will open with your message ready to send. Nothing is submitted or stored on this site.</p>
+                <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
         </div>
-        <div class="process-step">
-            <div class="step-number">02</div>
-            <div class="step-icon">🏢</div>
-            <h4>Strategy</h4>
-            <p>We architect a roadmap for success.</p>
-            <span class="arrow">→</span>
-        </div>
-        <div class="process-step">
-            <div class="step-number">03</div>
-            <div class="step-icon">🛠️</div>
-            <h4>Implementation</h4>
-            <p>Agile development with precision engineering.</p>
-            <span class="arrow">→</span>
-        </div>
-        <div class="process-step">
-            <div class="step-number">04</div>
-            <div class="step-icon">🚀</div>
-            <h4>Final Result</h4>
-            <p>Deployment and ongoing optimization.</p>
-        </div>
-    </div>
-</section>
+    </section>
+</main>
 
-<!-- DIGITAL SERVICES SECTION -->
-<section class="additional-services">
-    <h2>Digital Services</h2>
-    <div class="services-grid">
-        <div class="service-card">
-            <div class="service-icon">🎨</div>
-            <h4>UI/UX & Branding</h4>
-            <p>Logo design, brand identity, and high-end social media creatives.</p>
-            <div class="service-tags">
-                <span>Design</span>
-                <span>Branding</span>
-            </div>
-        </div>
-        <div class="service-card">
-            <div class="service-icon">🌐</div>
-            <h4>Website Development</h4>
-            <p>From custom portals to e-commerce and professional redesigns.</p>
-            <div class="service-tags">
-                <span>React</span>
-                <span>Modern UI</span>
-            </div>
-        </div>
-        <div class="service-card">
-            <div class="service-icon">🚀</div>
-            <h4>Infrastructure</h4>
-            <p>Domain registration, business email, and secure cloud hosting.</p>
-            <div class="service-tags">
-                <span>Security</span>
-                <span>Cloud</span>
-            </div>
-        </div>
-        <div class="service-card">
-            <div class="service-icon">📄</div>
-            <h4>Career Advice & CV Writing</h4>
-            <p>Practical career guidance and professional CVs tailored to your goals.</p>
-            <div class="service-tags">
-                <span>Career Guidance</span>
-                <span>CV Writing</span>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- CONTACT SECTION -->
-<section id="contact" class="contact">
-    <div class="contact-header">
-        <img class="contact-logo" src="assets/images/Logo mageta.png" alt="Mageta Software logo">
-        <h2>Get In Touch</h2>
-        <p>Ready to build something extraordinary? Our team is standing by.</p>
-    </div>
-    <div class="contact-content">
-        <div class="contact-info">
-            <div class="info-item">
-                <span class="info-icon">🕒</span>
-                <div>
-                    <h4>Operations</h4>
-                    <p>9:30 - 17:00 | Mon – Fri</p>
-                </div>
-            </div>
-            <div class="info-item">
-                <span class="info-icon">📞</span>
-                <div>
-                    <h4>Direct Line</h4>
-                    <p>India: +91 9779912753</p>
-                    <p>HR :+91 73474 09453</p>
-                    <p>Zimbabwe: +263 78 255 4299</p>
-                    <p>South Africa: +27 67 045 7230</p>
-                </div>
-            </div>
-            <div class="info-item">
-                <span class="info-icon">✉️</span>
-                <div>
-                    <h4>Inquiries</h4>
-                    <p>magetaproductioncomapny@gmail.com</p>
-                </div>
-            </div>
-            <div class="info-item">
-                <span class="info-icon">📍</span>
-                <div>
-                    <h4>Location</h4>
-                    <p>- Norton, Zimbabwe</p>
-                    <p>- Ludhniana, India</p>
-                    <p>- Rustenburg, South Africa</p>
-                </div>
-            </div>
-            <div class="info-item">
-                <span class="info-icon">📸</span>
-                <div>
-                    <h4>Instagram</h4>
-                    <p><a href="https://www.instagram.com/magetaproductioncompany.ltd/" target="_blank" rel="noopener noreferrer">@magetaproductioncompany.ltd</a></p>
-                </div>
-            </div>
-            <div class="info-item">
-                <span class="info-icon">🌍</span>
-                <div>
-                    <h4>Coverage</h4>
-                    <p>Worldwide / Remote & On-Site IT Solutions</p>
-                </div>
-            </div>
-            <div class="info-item">
-                <span class="info-icon">👥</span>
-                <div>
-                    <h4>Leadership</h4>
-                    <p>Sir Michael Manhanga & Sir Gabriel Manhanga</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- FOOTER -->
-<footer class="footer">
-    <p>&copy; <span id="year"></span> Mageta Software Inc. All rights reserved.</p>
-</footer>
-
-<div class="floating-actions">
-    <a href="mailto:magetaproductioncomapny@gmail.com?subject=Project%20Inquiry&body=Hello%20MagetaSoftware%20Inc.%2C%20I%20would%20like%20to%20discuss%20a%20project." class="action-float email-float" target="_blank" rel="noopener noreferrer" aria-label="Email us">
-        <img src="assets/images/Logo mageta.png" alt="Mageta logo" />
-    </a>
-    <a href="https://wa.me/919779912753?text=Hello%20MagetaSoftware%20Inc.%2C%20I%20would%20like%20to%20discuss%20a%20project." class="action-float whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M16.9 14.9c-.3-.2-1.7-.8-2-.9-.3-.1-.6-.1-.9.1-.2.2-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7l.3-.4c.1-.1.2-.2.3-.3.1-.1.1-.2.2-.3.1-.2.1-.3 0-.4-.1-.2-.8-1.9-.9-2.1-.1-.2-.2-.2-.4-.2h-.4c-.1 0-.3 0-.4.1-.2.2-.7.7-.7 1.7 0 1 .8 2 .9 2.1.1.2 1.6 2.5 3.8 3.4.5.2.9.3 1.3.4.5.1 1 .1 1.4.1.4 0 .8-.1 1.2-.2.3-.1 1-.4 1.1-.8.1-.4.1-.8 0-1-.1-.1-.2-.2-.4-.3z" fill="currentColor"/>
-            <path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.8-1.5A10 10 0 1 0 12 2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-    </a>
-</div>
-
-<aside class="mobile-notice" aria-label="Project inquiry notification">
-    <span class="notice-pulse"></span>
-    <span><strong>Have a project in mind?</strong><small>Let's make it visible.</small></span>
-    <a href="#contact" aria-label="Start a project inquiry">-&gt;</a>
-</aside>
-
+<footer class="footer funnel-footer"><a href="index.html" class="logo">Mageta<span>Software Inc.</span></a><p>© <span id="year"></span> Mageta Software Inc. All rights reserved.</p><div class="footer-actions"><a href="#contact">Start a conversation ↗</a><a href="terms.html">Terms &amp; Conditions</a></div></footer>
 <script src="js/main.js"></script>
 <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
+document.getElementById('inquiry-form').addEventListener('submit', function (event) {
+    event.preventDefault();
+    if (!this.reportValidity()) return;
+    const data = new FormData(this);
+    const subject = encodeURIComponent('Project inquiry — ' + data.get('service'));
+    const body = encodeURIComponent('Hello Mageta Software Inc.,\n\nMy name is ' + data.get('name') + '.\nEmail: ' + data.get('email') + '\nService: ' + data.get('service') + '\n\nProject details:\n' + (data.get('details') || 'I would like to discuss my project.') + '\n\nPlease let me know a suitable time for a short discovery call.');
+    document.getElementById('form-status').textContent = 'Opening your email app with the inquiry addressed to Mageta.';
+    window.location.href = 'mailto:magetaproductioncompany@gmail.com?subject=' + subject + '&body=' + body;
+});
 </script>
 </body>
 </html>
